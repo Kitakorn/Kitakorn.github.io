@@ -12,15 +12,56 @@
 
 <body>
     <header>
-        <nav aria-label="Primary">
-            <a href="#main">Home</a>
+        <nav id="header-nav" aria-label="Primary">
+            <a id="home-link" href="#main">Kritakorn</a>
+            <a id="about-link" href="#about">About</a>
+            <a id="experience-link" href="#experience">Experience</a>
+            <a id="projects-link" href="#projects">Projects</a>
+            <a id="contact-link" href="#contact">Contact</a>
         </nav>
     </header>
 
     <main id="main">
-        <h1>Welcome</h1>
-        <p>Start building your page here.</p>
-        <p>I just want to test whether github can render html files or not.</p>
+        <div id="hero" class="section">
+            <h1>Welcome to My Website</h1>
+            <p>Hello! I'm <br><strong>Kritakorn Homsud</strong></p>
+            <img id="profile-image" src="./assets/profile.jpg" alt="Profile Image" />
+            <p>Computer Science Student at PolyU</p>
+            <p>I build [type of projects] and enjoy [main interest].</p>
+            <span>Check out my work below!<br>
+                <button id="get-projects" aria-label="View Projects">View my projects</button>
+                <button id="get-resume" aria-label="Get Resume">Get Resume</button>
+            </span>
+            <span>
+                <a href="https://github.com/Kitakorn" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
+                    <img src="./assets/github.svg" alt="GitHub Logo" />
+                </a>
+                 - 
+                <a href="https://www.linkedin.com/in/kritakorn-homsud" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
+                    <img src="./assets/linkedin.svg" alt="LinkedIn Logo" />
+                </a>
+                 - 
+                <a href="mailto:24099395d@connect.polyu.hk" target="_blank" rel="noopener noreferrer" aria-label="Email">
+                    <img src="./assets/email.svg" alt="Email Logo" />
+                </a>
+            </span>
+        </div>
+        <div id="about" class="section">
+            <h2>About Me</h2>
+            <p>This is the about section.</p>
+        </div>
+        <div id="experience" class="section">
+            <h2>Experience</h2>
+            <p>This is the experience section.</p>
+        </div>
+        <div id="projects" class="section">
+            <h2>Projects</h2>
+            <p>This is the projects section.</p>
+        </div>
+        <div id="contact" class="section">
+            <h2>Contact</h2>
+            <p>This is the contact section.</p>
+        </div>
     </main>
 
     <footer>
