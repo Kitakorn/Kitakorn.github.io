@@ -9,6 +9,7 @@ body {
 }
 
 header {
+    width: 100%;
     height: 5rem;
     background-color: #fff;
     display: flex;
@@ -57,7 +58,24 @@ header {
 }
 
 .section {
-    min-height: 100svh;
+    width: 100%;
+    margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+    .section {
+        width: 90%;
+    }
+}
+
+@media (min-width: 1024px) {
+    .section {
+        width: 70%;
+    }
+}
+
+.section > *:not(:first-child) {
+    padding: 0 1rem;
 }
 
 #hero {
@@ -73,4 +91,81 @@ header {
     top: 50%;
     transform: translateY(-50%);
     border: 1px solid #ccc;
+}
+
+#experience h3 {
+    margin: 1rem 0;
+}
+
+.experience-item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+    margin-left: 3rem;
+}
+
+.experience-item h4 {
+    margin-top: 0;
+}
+
+.experience-date {
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+}
+
+.experience-details {
+    margin-left: 5rem;
+}
+
+.experience-item p::before{
+    content: "• ";
+}
+
+#projects {
+    display: flex;
+    flex-direction: column;
+}
+
+#projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+}
+
+.project-item {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+}
+
+.project-item:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.project-item img {
+    width: 100%;
+    height: auto;
+}
+
+.project-item h4 {
+    margin-bottom: 0.5rem;
+}
+
+.project-item p {
+    padding: 0 0.5rem;
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+#view-more-projects {
+    padding: 0.5rem;
+    margin-top: 0.5rem;
+    align-self: center;
+    min-width: 25%;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 8px;
 }
