@@ -62,20 +62,9 @@ header {
     margin: 0 auto;
 }
 
-@media (min-width: 768px) {
-    .section {
-        width: 90%;
-    }
-}
-
-@media (min-width: 1024px) {
-    .section {
-        width: 70%;
-    }
-}
-
-.section > *:not(:first-child) {
-    padding: 0 1rem;
+.section>*:not(:first-child) {
+    padding-left: 1rem;
+    padding-right: 1rem;
 }
 
 #hero {
@@ -139,6 +128,8 @@ header {
     flex-direction: column;
     margin-bottom: 1rem;
     border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 1rem;
 }
 
 .project-item:hover {
@@ -168,4 +159,67 @@ header {
     font-size: 1rem;
     font-weight: bold;
     border-radius: 8px;
+}
+
+.publication-item {
+    margin-bottom: 1rem;
+    padding: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.publication-item h3 {
+    margin-top: 0;
+}
+
+.publication-item > *:not(:first-child) {
+    margin-left: 1rem;
+}
+
+.education-item {
+    max-width: 1200px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 1rem;
+    gap: 16px;
+}
+
+.education-item * {
+    flex-grow: 1;
+    flex-basis: calc((476px - 100%) * 999);
+    margin: 0;
+}
+
+.education-item p {
+    display: flex;
+    align-items: center;
+}
+
+#skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+}
+
+.skill-item {
+    padding: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.skill-item * {
+    margin: 0;
+}
+
+@media (min-width: 768px) {
+    .section {
+        width: 90%;
+    }
+}
+
+@media (min-width: 1024px) {
+    .section {
+        width: 70%;
+    }
 }
