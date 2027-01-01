@@ -118,6 +118,7 @@ header {
 }
 
 #projects-grid {
+    padding: 0;
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 1rem;
@@ -151,14 +152,24 @@ header {
     margin-bottom: 0.5rem;
 }
 
-#view-more-projects {
+#view-all-projects {
     padding: 0.5rem;
-    margin-top: 0.5rem;
+    margin: 0.5rem auto;
     align-self: center;
     min-width: 25%;
     font-size: 1rem;
     font-weight: bold;
+    border: 1px solid #333;
     border-radius: 8px;
+    text-decoration: none;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    color: #333;
+}
+
+#view-all-projects:hover {
+    background-color: #f0f0f0;
+    color: #000;
 }
 
 .publication-item {
